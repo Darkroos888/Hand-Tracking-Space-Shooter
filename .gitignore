@@ -47,3 +47,4 @@ Thumbs.db
 /pymunk
 data/*.bak
 data/*.tmp
+docs/demo_gameplay.gif
