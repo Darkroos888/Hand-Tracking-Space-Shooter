@@ -6,7 +6,8 @@ This project is a *Space Shooter* game controlled by hand gestures using a webca
 
 Here is a preview of the game and how the hand tracking works:
 
-![Game Preview](docs/demo_gameplay.gif)
+![Game Preview](docs/demo_gameplay.GIF)
+
 *Example of hand tracking and shooting mechanics.*
 
 | Player Ship | Enemy Units |
